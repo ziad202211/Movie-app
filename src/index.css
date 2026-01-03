@@ -7,6 +7,16 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Add padding to body when navbar is fixed */
+body.has-fixed-navbar {
+  padding-top: 56px; /* Height of the navbar */
+}
+
+/* Remove the margin from the main container since we're using body padding */
+.container.py-4[style*="margin-top"] {
+  margin-top: 0 !important;
+}
+
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;

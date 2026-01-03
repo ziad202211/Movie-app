@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "rating": 9.3,
+    "genre": "Drama",
+    "image": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg",
+    "banner": "https://images2.alphacoders.com/450/thumb-1920-450291.jpg",
+    "desc": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+    "trailer": "https://www.youtube.com/watch?v=NmzuHjWmXOc"
+  },
+  {
+    "id": 2,
+    "title": "The Godfather",
+    "year": 1972,
+    "rating": 9.2,
+    "genre": "Crime",
+    "image": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+    "banner": "https://images5.alphacoders.com/131/thumb-1920-1315822.jpg",
+    "desc": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+    "trailer": "https://www.youtube.com/watch?v=UaVTIH8mujA"
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "rating": 9.0,
+    "genre": "Action",
+    "image": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg",
+    "banner": "https://i.redd.it/wxpkhhp0j3u41.png",
+    "desc": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+    "trailer": "https://www.youtube.com/watch?v=EXeTwQWrcwY"
+  },
+  {
+    "id": 4,
+    "title": "The Godfather Part II",
+    "year": 1974,
+    "rating": 9.0,
+    "genre": "Crime",
+    "image": "https://image.tmdb.org/t/p/w500/hek3koDUyRQk7FIhPXsa6mT2Zc3.jpg",
+    "banner": "https://images3.alphacoders.com/131/1315823.jpg",
+    "desc": "The early life and career of Vito Corleone in 1920s New York is portrayed while his son, Michael, expands and tightens his grip on his crime syndicate.",
+    "trailer": "https://www.youtube.com/watch?v=9O1Iy9od7-A"
+  },
+  {
+    "id": 5,
+    "title": "12 Angry Men",
+    "year": 1957,
+    "rating": 9.0,
+    "genre": "Drama",
+    "image": "https://image.tmdb.org/t/p/w500/ppd84D2i9W8jXmsyInGyihiSyqz.jpg",
+    "banner": "https://m.media-amazon.com/images/S/pv-target-images/b92d2865829416e35e7102a3934a2ee745f3b903a95678710442d4299d86f39c.jpg",
+    "desc": "The jury in a New York City murder case is frustrated by a single member whose skeptical caution forces them to more carefully consider the evidence.",
+    "trailer": "https://www.youtube.com/watch?v=TEN-2uTi2c0"
+  },
+  {
+    "id": 6,
+    "title": "Schindler's List",
+    "year": 1993,
+    "rating": 8.9,
+    "genre": "History",
+    "image": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+    "banner": "https://www.silverscreen.tours/wp-content/uploads/2021/02/schindlers-list-banner-01.jpg",
+    "desc": "In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis.",
+    "trailer": "https://www.youtube.com/watch?v=gG22XNhtnoY"
+  }
+]
